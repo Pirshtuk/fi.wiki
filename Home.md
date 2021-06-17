@@ -1,3 +1,3 @@
 Welcome to the fi wiki!
 
-Интеграция 
+[[Интеграция](https://github.com/Pirshtuk/fi/wiki/Home)]
